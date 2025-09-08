@@ -1,0 +1,23 @@
+# .gitignore
+
+# Python dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env/
+.env
+
+# Firebase credentials
+notesapp-firebase-credentials.json
+
+# IDE dosyaları
+.vscode/
+
+# macOS sistem dosyaları
+.DS_Store
+
+# Diğer
+*.log
